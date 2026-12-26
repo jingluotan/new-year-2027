@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#05070f">
+  <link rel="icon" href="data:,">
+  <title>2026，留下的片段</title>
+  <link rel="source" href="https://github.com/jingluotan/new-year-2027">
+  <script type="module" crossorigin src="./assets/studio-DYQ35evr.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/story-CiOG3DME.js">
+  <link rel="modulepreload" crossorigin href="./assets/draft-C613uepC.js">
+  <link rel="stylesheet" crossorigin href="./assets/studio-ChL2bGP5.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <p class="year" lang="en">2026</p>
+    <h1>把这一年，放在小马奔跑的路上</h1>
+    <p>照片和文字只存在这台电脑的浏览器里，不会上传。<br><a href="https://github.com/jingluotan/new-year-2027" target="_blank" rel="noopener noreferrer">jingluoyun · 源码</a></p>
+  </header>
+  <main>
+    <section id="opening-page" aria-labelledby="first-title">
+      <div class="heading"><h2 id="first-title">影片的第一眼</h2><p>黑夜里亮起一点光，光点聚成一句话，下面是你的名字。点一下，这句话就打散，重新聚成 2026。</p></div>
+      <div class="first">
+        <label for="question"></label>
+        <input id="question" maxlength="24" autocomplete="off" spellcheck="false" aria-describedby="question-help">
+        <p id="question-help"></p>
+        <label for="producer"></label>
+        <p class="signed"><input id="producer" maxlength="24" autocomplete="off" spellcheck="false" aria-describedby="producer-help"><span aria-hidden="true">出品</span></p>
+        <p id="producer-help"></p>
+      </div>
+    </section>
+    <section id="moments" aria-labelledby="moments-title">
+      <div class="heading"><h2 id="moments-title"></h2><p id="moments-help"></p></div>
+      <p id="samples" class="notice" hidden>现在放的是示例。加进第一张自己的照片后，没改过的示例片段会自动让开。</p>
+      <ol id="events"></ol>
+      <button id="add" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <span><b>添加照片</b><small>点这里选，或者直接拖进来，一次可以放好几张</small></span>
+      </button>
+      <input id="files" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp,.heic,.heif" multiple hidden>
+      <p id="trouble" class="notice" role="alert" hidden></p>
+    </section>
+    <section id="letter" aria-labelledby="letter-title">
+      <div class="heading"><h2 id="letter-title">写在最后的夜空里</h2><p>城堡在中间，左右两边是你写的字，下面是新年快乐。位置和影片里一样。</p></div>
+      <div class="sky">
+        <div class="card left"><label for="leftCard"></label><textarea id="leftCard" rows="6" spellcheck="false" aria-describedby="leftCard-help"></textarea><p id="leftCard-help"></p></div>
+        <svg class="castle" viewBox="-790 170 1580 772" aria-hidden="true">
+          <g id="half"><path d="M113 412V640H197V412Z"/><path d="M155 368C162 396 187 409 227 404Q220 420 207 418H103Q90 420 83 404C123 409 148 396 155 368Z"/><path d="M155 368V354"/><path d="M197 512H290V640H197Z"/><path d="M205 640V600a42 48 0 0 1 84 0V640"/><path d="M281 520V720H365V520Z"/><path d="M268 500H378L366 524H280Z"/><path d="M277 468V500H369V468Z"/><path d="M323 412C331 445 358 461 401 458Q393 474 379 472H267Q253 474 245 458C288 461 315 445 323 412Z"/><path d="M323 412V398"/><path d="M0 290H78V346H0"/><path d="M0 346H92V364H0"/><path d="M0 364H86L62 408H0"/><path d="M0 262H66C83 282 101 285 124 278Q114 294 94 292H0"/><path d="M0 214C7 234 32 244 70 240Q63 252 50 250H0"/><path d="M0 430H100V500H0"/><path d="M0 396C10 420 47 432 104 428Q94 442 75 440H0"/><path d="M0 500H104V566H0"/><path d="M0 442C17 476 75 493 166 488Q149 506 120 504H0"/><path d="M0 604H124V660H0"/><path d="M0 562H104C148 596 193 596 252 586Q242 608 222 606H0"/><path d="M332 662V716H488V662Z"/><path d="M344 606V640H476V606Z"/><path d="M344 638H476C486 652 502 654 522 648Q512 670 494 668H326Q308 670 298 648C318 654 334 652 344 638Z"/><path d="M410 536C420 576 456 595 512 594Q502 610 483 608H337Q318 610 308 594C364 595 400 576 410 536Z"/><path d="M410 536V522"/><path d="M0 754H560V832H0"/><path d="M230 714H566V756H230Z"/><path d="M286 770V832M334 770V832M382 770V832M430 770V832M478 770V832M526 770V832"/><path d="M566 736V832H650V736Z"/><path d="M608 678C616 712 642 729 684 726Q676 742 663 740H553Q540 742 532 726C574 729 600 712 608 678Z"/><path d="M608 678V664"/><path d="M599 798V773a9 9 0 0 1 18 0V798"/><path d="M0 690H150V832H0"/><path d="M0 646H124C177 674 230 674 300 664Q290 686 270 684H0"/><path d="M0 700H112V776H0"/><path d="M0 640C16 673 72 689 160 684Q144 702 115 700H0"/><path d="M-32 776V738a32 32 0 0 1 64 0V776"/><path d="M153 700V832H237V700Z"/><path d="M195 640C202 675 227 692 267 690Q260 706 247 704H143Q130 706 123 690C163 692 188 675 195 640Z"/><path d="M195 640V626"/><path d="M185 806V774a10 10 0 0 1 20 0V806"/><path d="M0 776H112L118 832H0"/><path d="M0 795H113M0 814H115"/><path d="M0 832H650V856H680V880H712V904H744V930H776V930H0"/><path d="M0 856H276M0 880H318M0 904H360M302 856H668M344 880H704M386 904H740"/><path d="M236 832H256L400 930H372Z"/></g>
+          <use href="#half" transform="scale(-1 1)"/>
+          <circle cx="0" cy="194" r="9"/><path d="M0 214V194"/>
+        </svg>
+        <div class="card right"><label for="rightCard"></label><textarea id="rightCard" rows="6" spellcheck="false" aria-describedby="rightCard-help"></textarea><p id="rightCard-help"></p></div>
+        <div class="closing"><p lang="en">Happy New Year 2027</p><label for="closingLine"></label><input id="closingLine" maxlength="24" autocomplete="off" spellcheck="false" aria-describedby="closingLine-help"><p id="closingLine-help"></p></div>
+      </div>
+      <div class="last"><label for="welcome"></label><p class="signed"><input id="welcome" maxlength="16" autocomplete="off" spellcheck="false" aria-describedby="welcome-help"><span aria-hidden="true" lang="en">2027</span></p><p id="welcome-help"></p></div>
+      <p id="balance" class="notice" role="status" hidden></p>
+    </section>
+  </main>
+  <footer>
+    <p id="saved" role="status"></p>
+    <button id="reset" type="button" class="plain">清空重来</button>
+    <button id="ending" type="button">只看结尾</button>
+    <button id="preview" type="button">看整部影片</button>
+    <button id="export" type="button" class="strong">导出网站</button>
+  </footer>
+  <dialog id="ask"><h2></h2><p></p><form method="dialog"><button value="no">先不</button><button value="yes" class="strong"></button></form></dialog>
+  <div id="drop" aria-hidden="true"><p>松手，放进这一年</p></div>
+</body>
+</html>

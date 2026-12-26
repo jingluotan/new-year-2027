@@ -1,0 +1,37 @@
+{
+  "year": "2026",
+  "question": "准备好新的一年了吗？",
+  "producer": "jingluoyun",
+  "welcome": "欢迎来到",
+  "blankLights": 8,
+  "music": {
+    "file": "music/amberlight.mp3", "credit": "'Amberlight' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+    "act3": { "file": "music/soar.mp3", "credit": "'Soar' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au" }
+  },
+  "ending": ["结束", "结束？", "不，这只是新的开始"],
+  "closingLine": "今年辛苦了，明年慢慢来",
+  "leftCard": ["一转眼又跨年啦，","好多照片翻出来，","才想起那天，","笑得多开心。"],
+  "rightCard": ["明年也别忘了联系，","有好吃的拍给我看，","新的一年，","我们继续一起凑热闹。"],
+  "texts": {
+    "next": "继续往前走",
+    "photoLoading": "照片马上就到",
+    "photoFailed": "照片没加载出来，再点一下试试",
+    "cameraOn": "打开摄像头",
+    "cameraOff": "关闭摄像头",
+    "cameraStarting": "正在打开摄像头…",
+    "cameraReady": "竖起食指移动，弯一下食指点击",
+    "cameraFailed": "用不了摄像头也没关系，直接点鼠标就行",
+    "soundOff": "关掉音乐",
+    "soundOn": "打开音乐",
+    "fullscreen": "全屏",
+    "close": "关闭照片"
+  },
+  "events": [
+    { "date": "2026-02-14", "photo": "photos/noodles.jpg", "note": "楼下那家面馆终于开门了" },
+    { "date": "2026-04-06", "photo": "photos/spring.jpg", "note": "傍晚的风吹来，春天真到了" },
+    { "date": "2026-06-19", "photo": "photos/room.jpg", "note": "搬完箱子，坐在空屋里喝水" },
+    { "date": "2026-08-11", "photo": "photos/rain.jpg", "note": "没带伞，躲在屋檐下聊透了" },
+    { "date": "2026-10-03", "photo": "photos/kitchen.jpg", "note": "第一次做饭，咸了但吃光了" },
+    { "date": "2026-12-20", "photo": "photos/table.jpg", "note": "天冷下来，又凑在一桌吃饭" }
+  ]
+}
