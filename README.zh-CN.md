@@ -4,7 +4,7 @@
 
 这是一部在浏览器里播放的交互式粒子短片，从 2026 年马年走到 2027 年羊年。开篇的一句话会化作 2026，再聚成一匹奔跑在彩虹路上的小马，沿途陆续亮起可以点开的回忆；穿过金色时光隧道后，小羊、城堡和烟花一起迎接 2027。
 
-![New Year 2027](cover.jpg)
+[![New Year 2027 演示：一句话化作 2026、小马、金色隧道、城堡和烟花](demo.webp)](https://jingluotan.github.io/new-year-2027/)
 
 在线观看：https://jingluotan.github.io/new-year-2027/
 

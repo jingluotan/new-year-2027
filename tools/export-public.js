@@ -66,7 +66,7 @@ export function exportPublic(destination) {
   }
 
   const paths = new Map(files.map(path => [path, path]))
-  for (const file of ['README.md', 'README.zh-CN.md', 'cover.jpg']) {
+  for (const file of ['README.md', 'README.zh-CN.md', 'cover.jpg', 'demo.webp']) {
     paths.set(file, existsSync(join(root, 'docs/public')) ? 'docs/public/' + file : file)
   }
   for (const [folder, pattern] of Object.entries(folders)) {

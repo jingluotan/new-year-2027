@@ -6,6 +6,7 @@ import { extname } from 'node:path'
 // These inputs have no user-editable tags. Review the font name tables and the model
 // and numeric archives again before accepting any replacement.
 const reviewed = new Map([
+  ['demo.webp', '2424327568bf7a69e4c5203fd8045026fbfd3f3371d24e4435c872f0e50596b2'],
   ['public/fonts/cormorant.woff2', 'd80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235'],
   ['public/fonts/numerals.woff2', '4eaaf5fdd29b10b5e01f3d8bb4ea1da1a856f45feb299b03c8646be393604f9f'],
   ['public/fonts/hanzi-medians.bin', '8d3ede4ef2f0fd8bffea02cfc181a3e1a4236211d2ed8981225a4fbb94e863cb'],

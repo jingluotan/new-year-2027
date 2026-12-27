@@ -4,7 +4,7 @@
 
 New Year 2027 is an interactive particle film in the browser that moves from 2026 to 2027. A question turns into 2026 and then a horse running along a rainbow road where memories open; a golden tunnel leads to a sheep, a castle and fireworks welcoming 2027.
 
-![New Year 2027](cover.jpg)
+[![New Year 2027: a question becomes 2026, a horse, a golden tunnel, a castle and fireworks](demo.webp)](https://jingluotan.github.io/new-year-2027/)
 
 Live page: https://jingluotan.github.io/new-year-2027/
 
